@@ -1,0 +1,6 @@
+interface:
+  display_name: "日本語技術文書"
+  short_description: "技術報告書や研究レポートを明快な日本語で作成・校正"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "$japanese-tech-writing-gen を使って、この結果を日本語の技術報告書にまとめて。"
