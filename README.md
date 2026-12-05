@@ -1,6 +1,6 @@
 # japanese-tech-writing-gen
 
-> 本スキルは、k16shikano さんの [japanese-tech-writing](https://gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d) と [cognitive-rhythm-writing](https://gist.github.com/k16shikano/eb2929f13ed19c97188393d297be8432) を加工して作成しました。
+> 本スキルは、k16shikano さんの [japanese-tech-writing](https://gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d) と [cognitive-rhythm-writing](https://gist.github.com/k16shikano/eb2929f13ed19c97188393d297be8432) を基盤にして作成されました。
 
 `japanese-tech-writing-gen` は、日本語の技術文書を新規執筆、再構成、校正、レビューするためのエージェント用スキルである。結論先行、根拠に基づく記述、事実、仮定、推論、要件、決定の区別、1 段落 1 トピック、明快で簡潔な日本語を規範として定める。本リポジトリには、Claude Code 版と Codex 版の 2 系統を収めている。
 
