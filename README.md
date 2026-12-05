@@ -45,7 +45,7 @@ japanese-tech-writing-gen/
 
 ### SKILL.md と詳細規範の 2 層構成
 
-本スキルは、常時読み込まれる短い手順書（`SKILL.md`、73 行）と、必要時のみ参照する詳細規範（`references/writing-rules.md`、370 行）の 2 層に分けている。
+本スキルは、常時読み込まれる短い手順書（`SKILL.md`、73 行）と、必要時のみ参照する詳細規範（`references/writing-rules.md`、368 行）の 2 層に分けている。
 
 この分離は、`SKILL.md` の作業手順 4 に基づく。通常の文書作成や校正では `SKILL.md` の手順と基本規則だけで作業を進め、分量のある文書、様式が厳密な文書、判断に迷う規則がある場合に限って `references/writing-rules.md` を読む仕組みである。
 
@@ -62,7 +62,7 @@ japanese-tech-writing-gen/
 
 ### writing-rules.md の章立て
 
-`references/writing-rules.md` は、k16shikano の 2 つの規範（`japanese-tech-writing` と `cognitive-rhythm-writing`）、文章校正ガイドの付録 B、木下是雄『理科系の作文技術』の一部を統合した詳細規範である。冒頭の「文書タイプの判定」では、報告書系に §1 から §7 を適用し、読み物系に §1 から §8 を適用することを定める。各章の内容は次のとおりである。
+`references/writing-rules.md` は、k16shikano の 2 つの規範（`japanese-tech-writing` と `cognitive-rhythm-writing`）と木下是雄『理科系の作文技術』の一部を統合した詳細規範である。冒頭の「文書タイプの判定」では、報告書系に §1 から §7 を適用し、読み物系に §1 から §8 を適用することを定める。各章の内容は次のとおりである。
 
 - **§0 生成の大原則**：材料にあることだけを書く原則、結論先行、主結論を一文で言える状態の確認、過不足のない記述、読者の確認を定める。
 - **§1 構成**：全体の組み立て、実験報告と技術報告の型、節と節のつなぎと前方参照の扱いを定める。

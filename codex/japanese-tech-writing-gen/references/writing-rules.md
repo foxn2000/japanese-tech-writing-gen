@@ -1,11 +1,10 @@
 # 日本語技術文書の執筆・推敲規範
 
 日本語の技術文書を新規執筆、再構成、校正するときに使う詳細規範。
-以下の資料を統合した（k16shikano の2規範と文章校正ガイドを主軸とし、『理科系の作文技術』からは生成に有効な数点のみ採る）。
+以下の資料を統合した（k16shikano の2規範を主軸とし、『理科系の作文技術』からは生成に有効な数点のみ採る）。
 
 - 日本語技術文書の文章規範（k16shikano, japanese-tech-writing, Unlicense）
 - 認知リズムを生むための日本語ライティング規範（k16shikano, cognitive-rhythm-writing）
-- 文章校正ガイド（付録B：Claude語・時制・データの扱い）
 - 木下是雄『理科系の作文技術』（結論先行・逆茂木型・事実と評価の分離のみ）
 
 ## 文書タイプの判定
@@ -366,5 +365,4 @@ LLMが出しやすい、論点を増やさず「ちゃんと書いている感�
 
 - k16shikano「japanese-tech-writing／日本語技術文書の文章規範」（Unlicense）https://gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d
 - k16shikano「cognitive-rhythm-writing／認知リズムを生むための日本語ライティング規範」https://gist.github.com/k16shikano/eb2929f13ed19c97188393d297be8432
-- 「文章校正ガイド」（付録B：Claude に対する writing の指示）
 - 木下是雄『理科系の作文技術』中公新書 624、1981（結論先行・逆茂木型・事実と評価の分離のみ採用）
